@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastianvil)
 [![Gmail](https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebastianvh86@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%230F766E.svg?style=for-the-badge&logo=astro&logoColor=white)](https://portfolio-sv.sebastianvh86.workers.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%230F766E.svg?style=for-the-badge&logoColor=white)](https://portfolio-sv.sebastianvh86.workers.dev)
 
 </div>
 
