@@ -33,10 +33,11 @@
 
 ## Currently Learning
 
-- Sharpening frontend skills while developing my portfolio web page.
+- Ai agenting tools and developing construx platform for construction business.
 
 ## Featured Projects
 
+- **[Construx] (https://construxmx.com)** - Construction app for site control.
 - **[Calm Mind](https://github.com/SebastianVi1/calm-mind)** — Mental wellness mobile app for detecting anxiety and depression.
 - **[MagnetPlay](https://github.com/SebastianVi1/magnetPlay-deployment)** — Personal streaming plataform.
 
